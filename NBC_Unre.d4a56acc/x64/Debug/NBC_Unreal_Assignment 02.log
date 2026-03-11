@@ -1,0 +1,12 @@
+﻿  Archer.cpp
+  Game.cpp
+  Magician.cpp
+  Magician.h
+  main.cpp
+  Monster.cpp
+  Player.cpp
+  Thief.cpp
+  Warrior.cpp
+  코드를 생성하고 있습니다...
+NBC_Unre.d4a56acc\x64\Debug\Magician.obj : warning LNK4042: 개체가 두 번 이상 지정되었습니다. 나머지는 무시됩니다.
+  NBC_Unreal_Assignment 02.vcxproj -> D:\MyProject\VisualStudio\NBC_Unreal_Assignment 02\x64\Debug\NBC_Unreal_Assignment 02.exe

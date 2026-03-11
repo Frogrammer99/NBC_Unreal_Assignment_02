@@ -1,0 +1,270 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Archer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Archer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Magician.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Magician.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Monster.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Monster.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Warrior.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Warrior.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Warrior.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Warrior.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Thief.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Thief.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Thief.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Thief.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Monster.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Monster.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Magician.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Magician.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Archer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D4A56ACC-2C92-437C-93D7-7D4EF5CE1F07}|NBC_Unreal_Assignment 02.vcxproj|solutionrelative:Archer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Archer.cpp",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Archer.cpp",
+              "RelativeDocumentMoniker": "Archer.cpp",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Archer.cpp",
+              "RelativeToolTip": "Archer.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T02:47:18.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Player.h",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Player.h",
+              "RelativeDocumentMoniker": "Player.h",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Player.h",
+              "RelativeToolTip": "Player.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T01:26:37.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Thief.h",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Thief.h",
+              "RelativeDocumentMoniker": "Thief.h",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Thief.h",
+              "RelativeToolTip": "Thief.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T02:29:23.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Warrior.h",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Warrior.h",
+              "RelativeDocumentMoniker": "Warrior.h",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Warrior.h",
+              "RelativeToolTip": "Warrior.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T01:37:33.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Magician.cpp",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Magician.cpp",
+              "RelativeDocumentMoniker": "Magician.cpp",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Magician.cpp",
+              "RelativeToolTip": "Magician.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T02:12:36.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Monster.cpp",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Monster.cpp",
+              "RelativeDocumentMoniker": "Monster.cpp",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Monster.cpp",
+              "RelativeToolTip": "Monster.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T03:18:31.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Player.cpp",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Player.cpp",
+              "RelativeDocumentMoniker": "Player.cpp",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Player.cpp",
+              "RelativeToolTip": "Player.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T01:30:45.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Thief.cpp",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Thief.cpp",
+              "RelativeDocumentMoniker": "Thief.cpp",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Thief.cpp",
+              "RelativeToolTip": "Thief.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T02:32:34.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Warrior.cpp",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Warrior.cpp",
+              "RelativeDocumentMoniker": "Warrior.cpp",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Warrior.cpp",
+              "RelativeToolTip": "Warrior.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T01:45:02.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Game.cpp",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Game.cpp",
+              "RelativeDocumentMoniker": "Game.cpp",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Game.cpp",
+              "RelativeToolTip": "Game.cpp",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T10:24:13.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Game.h",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Game.h",
+              "RelativeDocumentMoniker": "Game.h",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Game.h",
+              "RelativeToolTip": "Game.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T10:22:21.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T07:45:19.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Monster.h",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Monster.h",
+              "RelativeDocumentMoniker": "Monster.h",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Monster.h",
+              "RelativeToolTip": "Monster.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T03:05:10.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Magician.h",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Magician.h",
+              "RelativeDocumentMoniker": "Magician.h",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Magician.h",
+              "RelativeToolTip": "Magician.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T02:00:16.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Archer.h",
+              "DocumentMoniker": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Archer.h",
+              "RelativeDocumentMoniker": "Archer.h",
+              "ToolTip": "D:\\MyProject\\VisualStudio\\NBC_Unreal_Assignment 02\\Archer.h",
+              "RelativeToolTip": "Archer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-11T02:41:17.579Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
